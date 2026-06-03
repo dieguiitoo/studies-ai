@@ -184,5 +184,5 @@ Como sabemos que o projeto foi bem-sucedido?
 
 ## Referências
 - [Product Requirements Document - Wikipedia](https://en.wikipedia.org/wiki/Product_requirements_document)
-- [The Mom Test](https://www.goodreads.com/book/show/23574692-the-mom-test) - Livro sobre validação de ideias
+- [The Mom Test](https://a.co/d/0iDU1Cly) - Livro sobre validação de ideias
 - [Inspired by Marty Cagan](https://www.svpg.com/) - Boas práticas em product management
